@@ -1,0 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Manrope', sans-serif;
+  background:
+    radial-gradient(circle at 10% 10%, rgba(42, 105, 246, 0.14), transparent 32%),
+    radial-gradient(circle at 92% 18%, rgba(42, 42, 42, 0.08), transparent 27%),
+    #f7f9ff;
+  color: rgb(42 42 42);
+}
